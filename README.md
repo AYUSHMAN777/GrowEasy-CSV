@@ -103,7 +103,7 @@ GrowEasy CSV/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USER/groweasy-csv.git
+git clone https://github.com/AYUSHMAN777/GrowEasy-CSV.git
 cd groweasy-csv
 npm install
 ```
